@@ -1,0 +1,23 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  --color-primary: #1a3a4a;
+  --color-accent: #4db6ac;
+  --color-bg-light: #f7fafa;
+  --color-bg-dark: #0d1f2d;
+  --radius-card: 0.75rem;
+  --radius-button: 0.5rem;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-bg-light text-slate-800 font-sans antialiased; }
+}
+
+.rail-text { writing-mode: vertical-rl; text-orientation: mixed; }
+.glass-nav { @apply bg-white/80 backdrop-blur-md border-b border-slate-200; }
+.btn-primary { @apply bg-primary text-white px-6 py-3 rounded-button font-semibold transition-all hover:bg-primary/90 hover:shadow-lg active:scale-95; }
+.btn-outline { @apply border-2 border-primary text-primary px-6 py-3 rounded-button font-semibold transition-all hover:bg-primary hover:text-white active:scale-95; }
